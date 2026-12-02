@@ -5,7 +5,7 @@
 - Họ và tên: Trần Việt Tiến
 - MSSV: 2A202603394
 - Lớp: K5 · L3/L4 · Track 2 · Day18
-- Repo bài nộp: `K5-L3L4-Track2-DAY18-TranVietTien-2A202603394-Data-Pipelines`
+- Repo bài nộp: [K5-L3L4-Track2-DAY18-TranVietTien-2A202603394-Data-Pipelines](https://github.com/chuvoicon-cpu/K5-L3L4-Track2-DAY18-TranVietTien-2A202603394-Data-Pipelines)
 - Commit được nộp: `5f21755` (commit code + log + báo cáo)
 - Python, hệ điều hành và phiên bản dependency thực tế: Python 3.14.4 trên Linux; pytest 8.4.2 trong `.venv`; core chỉ dùng thư viện chuẩn.
 
